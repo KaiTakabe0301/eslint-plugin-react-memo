@@ -1,6 +1,6 @@
 {
   "name": "@kaitakabe0301/eslint-plugin-react-memo",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "ESLint plugin to enforce useCallback usage in React custom hooks",
   "keywords": [
     "eslint",
